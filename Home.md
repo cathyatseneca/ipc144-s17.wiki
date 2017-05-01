@@ -1,6 +1,6 @@
 * [My schedule](http://scs.senecac.on.ca/~catherine.leung)
-* [Course Addenda](DSA555-Course-Addenda)
-* [Course Notes](https://www.gitbook.com/book/cathyatseneca/data-structures-and-algorithms/details)
+* [Course Addenda](IPC144-Course-Addenda)
+* [Course Notes]()
 
 ## Labs
 * [Lab 0](Lab-0)
