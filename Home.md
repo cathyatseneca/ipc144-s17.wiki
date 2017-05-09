@@ -3,7 +3,7 @@
 * [Course Notes]()
 
 ## Labs
-* [Lab 0](Lab-0)
+
 * [Lab 1](Lab-1)
 * [Lab 2](Lab-2)
 * [Lab 3](Lab-3)
