@@ -13,3 +13,13 @@
 * Tamanna Chhabra
 * Office: TBA
 * Email: TBA
+
+## Evaluation
+
+### Labs
+
+### Project
+
+### Quizzes
+
+### Final Exam
