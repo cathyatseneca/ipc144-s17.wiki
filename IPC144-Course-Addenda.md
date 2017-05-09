@@ -16,11 +16,11 @@
 
 ## Evaluation
 
-Workshops - 30%
-Final Project - 10%
-Quizzes - 15%
-Tests - 20%
-Final Exam - 15%
+* Workshops - 30%
+* Final Project - 10%
+* Quizzes - 15%
+* Tests - 20%
+* Final Exam - 15%
 
 ### Workshops (Labs)
 Workshops always consists of 3 components:
