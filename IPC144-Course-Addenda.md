@@ -24,12 +24,15 @@ Final Exam - 15%
 
 ### Workshops (Labs)
 Workshops always consists of 3 components:
-   * in-lab + attendance - you are expected to complete and submit labs by end of the lab period.  You are also expected to attend the lab period.  You can only get full marks for this portion of the workshop if you are in attendance in the lab and you complete this portion by the end of the lab period.  You can get part marks by submitting this portion with your at-home portion.
-   * at-home - this is due 2 days before the next workshop (counting weekends and holidays).  If you do not submit the at home portion of your workshop by the due date.  you will get 0. 
-   * reflection - this is to be submitted with your at-home grade.  Again, late submissions are not accepted. Answers that are shallow will also get a grade of 0.
+   * in-lab + attendance - you are expected to complete and submit labs by end of the lab period.  You are also expected to attend the lab period.  You can only get full marks for this portion of the workshop if you are in attendance in the lab and you complete this portion by the end of the lab period.  You can get part marks by submitting this portion with your at-home portion. (30% of workshop mark)
+   * at-home - this is due 2 days before the next workshop (counting weekends and holidays).  If you do not submit the at home portion of your workshop by the due date.  you will get 0.  (30% of workshop mark)
+   * reflection - this is to be submitted with your at-home grade.  Again, late submissions are not accepted. Answers that are shallow will also get a grade of 0. (40% of workshop mark)
 
-### Project
 
 ### Quizzes
 
-### Final Exam
+In general, there will be a quiz each class in the lecture class at the start of the class.  The quiz is based on reading of the material for the current week along with a simple walkthrough of the topic covered in the previous week.
+
+### Project
+
+The course has a project that  will have multiple milestones.  You are expected to work on this project over the course of the term and meet the milestone requirements.
