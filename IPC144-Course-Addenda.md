@@ -24,9 +24,14 @@
 
 ### Workshops (Labs)
 Workshops always consists of 3 components:
-   * in-lab + attendance - you are expected to complete and submit labs by end of the lab period.  You are also expected to attend the lab period.  You can only get full marks for this portion of the workshop if you are in attendance in the lab and you complete this portion by the end of the lab period.  You can get part marks by submitting this portion with your at-home portion. (30% of workshop mark)
-   * at-home - this is due 2 days before the next workshop (counting weekends and holidays).  If you do not submit the at home portion of your workshop by the due date.  you will get 0.  (30% of workshop mark)
-   * reflection - this is to be submitted with your at-home grade.  Again, late submissions are not accepted. Answers that are shallow will also get a grade of 0. (40% of workshop mark)
+   * in-lab + attendance (30% of workshop mark) - you are expected to complete and submit the in-lab portion of the workshop by the end of the lab period.  You are also expected to attend the lab period.  You can only get full marks for this portion of the workshop if you are in attendance in the lab and you complete this portion by the end of the lab period.  You can get part marks by submitting this portion with your at-home portion. 
+   * at-home (30% of workshop mark) - this is due 2 days before the next workshop (counting weekends and holidays).  If you do not submit the at home portion of your workshop by the due date.  you will get 0.  
+   * reflection (40% of workshop mark) - this is to be submitted with your at-home grade.  Again, late submissions are not accepted. Answers that are shallow will also get a grade of 0.
+
+
+All three components will be submitted via the submitter on matrix.
+
+** NOTE completion of each section does not guarantee a full grade. Quality of your work matters. **
 
 
 ### Quizzes
