@@ -8,7 +8,7 @@
 * twitter: cathyatseneca
 * Schedule:  http://scs.senecac.on.ca/~catherine.leung/
 
-### Weeks 8 to 13
+### Weeks 8 to 14
 
 * Tamanna Chhabra
 * Office: TBA
