@@ -31,7 +31,7 @@ Workshops always consists of 3 components:
 
 All three components will be submitted via the submitter on matrix.
 
-** NOTE completion of each section does not guarantee a full grade. Quality of your work matters. **
+**NOTE completion of each section does not guarantee a full grade. Quality of your work matters.**
 
 
 ### Quizzes
