@@ -32,12 +32,11 @@
 ## Week 3
 
 ### Reading
-* []()
-* []()
-* []()
+* [Logic](https://scs.senecac.on.ca/~ipc144/pages/content/const.html)
+* [Style Guidelines](https://scs.senecac.on.ca/~ipc144/pages/content/style.html)
 
 ### Tasks/Workshops
-* [Workshop ]()
+* [Workshop2: Computations](https://scs.senecac.on.ca/~ipc144/dynamic/workshops/w2.html)
 
 ### Assessments/Due
 * Quiz 2 based on Week 3 readings
@@ -46,20 +45,19 @@
 
 
 ***
-## Week 3
+## Week 4
 
 ### Reading
-* []()
-* []()
-* []()
+* [Testing and Debugging](https://scs.senecac.on.ca/~ipc144/pages/content/walks.html)
+* [Arrays](https://scs.senecac.on.ca/~ipc144/pages/content/array.html)
 
 ### Tasks/Workshops
-* [Workshop ]()
+* [Workshop 3: Logic ](https://scs.senecac.on.ca/~ipc144/dynamic/workshops/w3.html)
 
 ### Assessments/Due
-* Quiz 2 based on Week 3 readings
-* Workshop 1, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
-* Workshop 2, in-class by end lab
+* Quiz 3 based on Week 4 readings
+* Workshop 2, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
+* Workshop 3, in-class by end lab
 
 
 ***
