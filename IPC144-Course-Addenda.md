@@ -46,3 +46,4 @@ The course has a project that  will have multiple milestones.  You are expected 
 On a test and on final exam you will be allowed a study sheet.  This study sheet must be 
 * 8.5" X 11" white paper
 * typed out without any handwritten notes
+You will also be allowed a non-programmable calculator
