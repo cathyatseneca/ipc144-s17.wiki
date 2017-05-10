@@ -10,7 +10,7 @@
 * [Set Up Your Tools](ipc-startup-tasks)
 
 ### Completed by end of week
-* got matrix account
+* request and receive your matrix account
 * installed appropriate software to your home machine if you wish to work from home
 
 ***
