@@ -78,8 +78,8 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 ***
 ## Week 6
 ### Reading
-* [Functions]()
-* [Pointers]()
+* [Functions](https://scs.senecac.on.ca/~ipc144/pages/content/modul.html)
+* [Pointers](https://scs.senecac.on.ca/~ipc144/pages/content/point.html)
 
 ### Tasks/Workshops
 * [Workshop 5: Structures]()
