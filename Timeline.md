@@ -22,7 +22,7 @@
 * [Expressions](https://scs.senecac.on.ca/~ipc144/pages/content/expre.html)
 
 ### Tasks/Workshops
-* [Workshop 1: Getting Started](https://scs.senecac.on.ca/~ipc144/dynamic/workshops/w1.html)
+* [Workshop 1: Getting Started]()
 
 ### Assessments/Due
 * Quiz 1 based on Week 2 readings
@@ -36,7 +36,7 @@
 * [Style Guidelines](https://scs.senecac.on.ca/~ipc144/pages/content/style.html)
 
 ### Tasks/Workshops
-* [Workshop2: Computations](https://scs.senecac.on.ca/~ipc144/dynamic/workshops/w2.html)
+* [Workshop2: Computations]()
 
 ### Assessments/Due
 * Quiz 2 based on Week 3 readings
@@ -52,7 +52,7 @@
 * [Arrays](https://scs.senecac.on.ca/~ipc144/pages/content/array.html)
 
 ### Tasks/Workshops
-* [Workshop 3: Logic ](https://scs.senecac.on.ca/~ipc144/dynamic/workshops/w3.html)
+* [Workshop 3: Logic ]()
 
 ### Assessments/Due
 * Quiz 3 based on Week 4 readings
