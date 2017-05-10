@@ -36,8 +36,13 @@ All three components will be submitted via the submitter on matrix.
 
 ### Quizzes
 
-In general, there will be a quiz each class in the lecture class at the start of the class.  The quiz is based on reading of the material for the current week along with a simple walkthrough of the topic covered in the previous week.
+In general, there will be a quiz each class in the lecture class at the start of the class.  The quiz is based on reading of the material for the current week along with a simple walkthrough of the topic covered in the previous week.  Quizzes are closed book.
 
 ### Project
 
 The course has a project that  will have multiple milestones.  You are expected to work on this project over the course of the term and meet the milestone requirements.
+
+### Test/Exams
+On a test and on final exam you will be allowed a study sheet.  This study sheet must be 
+* 8.5" X 11" white paper
+* typed out without any handwritten notes
