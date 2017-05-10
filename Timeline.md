@@ -1,3 +1,4 @@
+NOTE: Workshop links are not currently in place as they are being updated.  Will edit when they become available.
 
 ## Week 1
 
