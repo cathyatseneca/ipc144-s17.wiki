@@ -62,69 +62,46 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 
 
 ***
-## Week 3
+## Week 5
 
 ### Reading
-* []()
-* []()
-* []()
+* [Structure Types](https://scs.senecac.on.ca/~ipc144/pages/content/struc.html)
 
 ### Tasks/Workshops
-* [Workshop ]()
+* [Workshop 4: Arrays]()
 
 ### Assessments/Due
-* Quiz 2 based on Week 3 readings
-* Workshop 1, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
-* Workshop 2, in-class by end lab
-
+* Quiz 4 based on Week 5 readings
+* Workshop 3, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
+* Workshop 4, in-class by end lab
 
 ***
-## Week 3
-
+## Week 6
 ### Reading
-* []()
-* []()
-* []()
+* [Functions]()
+* [Pointers]()
 
 ### Tasks/Workshops
-* [Workshop ]()
+* [Workshop 5: Structures]()
 
 ### Assessments/Due
-* Quiz 2 based on Week 3 readings
-* Workshop 1, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
-* Workshop 2, in-class by end lab
+* Quiz 5 based on Week 6 readings
+* Workshop 4, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
+* Workshop 5, in-class by end lab
 
 ***
-## Week 3
+## Week 7
 
 ### Reading
-* []()
-* []()
-* []()
+* None for this week
 
 ### Tasks/Workshops
-* [Workshop ]()
+* [Workshop 6: Functions ]()
 
 ### Assessments/Due
-* Quiz 2 based on Week 3 readings
-* Workshop 1, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
-* Workshop 2, in-class by end lab
-
-***
-## Week 3
-
-### Reading
-* []()
-* []()
-* []()
-
-### Tasks/Workshops
-* [Workshop ]()
-
-### Assessments/Due
-* Quiz 2 based on Week 3 readings
-* Workshop 1, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
-* Workshop 2, in-class by end lab
+* Test 1 (during lecture period)
+* Workshop 5, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
+* Workshop 6, in-class by end lab
 
 ***
 ## Break Week
