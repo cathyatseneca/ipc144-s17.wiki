@@ -7,7 +7,7 @@
 * [Compilers](https://scs.senecac.on.ca/~ipc144/pages/content/compi.html)| [Setup Environment](ipc-startup-tasks)|
 
 ### Tasks/Workshops
-* [Set Up Your Tools]
+* [Set Up Your Tools](ipc-startup-tasks)
 
 
 ***
