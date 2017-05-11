@@ -8,7 +8,7 @@ During this first week you will need to do a number of tasks to make sure you ha
 
 ### Windows Users
 If you are running windows you will need to download the following:
-* Visual Studio 2015 Community Edition
+* [Visual Studio 2015 Community Edition](https://e5.onthehub.com/WebStore/OfferingDetails.aspx?o=e9bfe000-ec2e-e511-940e-b8ca3a5db7a1&ws=37c5af0e-ff14-e511-940d-b8ca3a5db7a1&vsro=8)
 * [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/) (or some other ssh client)
 * [Filezilla](https://filezilla-project.org/download.php?type=client) (or some other ftp client)
 
