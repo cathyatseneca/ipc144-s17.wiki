@@ -7,4 +7,4 @@
 
 ## resources
 
-* [Crockford on JavaScript the Early Years](https://youtu.be/JxAXlJEmNMg?t=1s)- Not about C, its a really good history of programming languages
+* [Crockford on JavaScript the Early Years](https://youtu.be/JxAXlJEmNMg?t=1s)- A history about what led to JavaScript.  While its not strictly about C, this video is actually a pretty good history of computers and programming languages.
