@@ -18,5 +18,7 @@ You will need to be able to run windows on your computer.  There are two options
 1) You can use use a virtual machine and install windows on your virtual machine
 2) You can create a bootcamp partition.  It is possible to use a VM to access this partition or you can boot into it directly
 
-As a student at seneca college you can get a copy of windows here:
+Either way you will need a copy of windows.  If you choose to go the VM route, you can take a look at various options to do so.  The site below provides discounted software for your use as a seneca student.  You might want to check there first to see if it costs less than if you bought it outside.
+
 [https://senecacollege.onthehub.com/WebStore/Welcome.aspx](https://senecacollege.onthehub.com/WebStore/Welcome.aspx)
+
