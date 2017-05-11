@@ -13,7 +13,10 @@ If you are running windows you will need to download the following:
 * [Filezilla](https://filezilla-project.org/download.php?type=client) (or some other ftp client)
 
 ### Mac Users
-If you are using a Mac, you can still work on your assignments on your own machine.  However, there will be a bit more setup (something you should do anyways if not for this course then for other courses).  
 
-* I am going to find out if VS for mac is acceptable if yes, this would be easier than to setup bootcamp with windows.  If not, you will need to do a bootcamp setup.
+You will need to be able to run windows on your computer.  There are two options for doing this:
+1) You can use use a virtual machine and install windows on your virtual machine
+2) You can create a bootcamp partition.  It is possible to use a VM to access this partition or you can boot into it directly
 
+As a student at seneca college you can get a copy of windows here:
+[https://senecacollege.onthehub.com/WebStore/Welcome.aspx](https://senecacollege.onthehub.com/WebStore/Welcome.aspx)
