@@ -6,3 +6,5 @@
 
 
 ## resources
+
+* [Javascript the Good Parts] - Not about C, its a really good history of programming languages(https://www.youtube.com/watch?v=JxAXlJEmNMg&index=1&list=PLgEN6Yip8UBKt4j7_KJhhAMnggkA-5svC)
