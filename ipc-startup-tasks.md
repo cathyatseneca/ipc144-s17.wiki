@@ -22,3 +22,4 @@ Either way you will need a copy of windows.  If you choose to go the VM route, y
 
 [https://senecacollege.onthehub.com/WebStore/Welcome.aspx](https://senecacollege.onthehub.com/WebStore/Welcome.aspx)
 
+Once you have bootcamp or your vm installed, please proceed to installing software as described above for installing software on windows
