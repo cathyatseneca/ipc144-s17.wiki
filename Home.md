@@ -7,4 +7,4 @@
 
 ## resources
 
-* [Crockford on JavaScript the Early Years](https://www.youtube.com/watch?v=JxAXlJEmNMg&index=1&list=PLgEN6Yip8UBKt4j7_KJhhAMnggkA-5svC)- Not about C, its a really good history of programming languages
+* [Crockford on JavaScript the Early Years](https://youtu.be/JxAXlJEmNMg?t=1s)- Not about C, its a really good history of programming languages
