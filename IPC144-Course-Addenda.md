@@ -11,8 +11,8 @@
 ### Weeks 8 to 14
 
 * Tamanna Chhabra
-* Office: TBA
-* Email: TBA
+* Office: T2091
+* Email: tamanna.chhabra@senecacollege.ca
 
 ## Evaluation
 
