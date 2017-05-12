@@ -40,7 +40,7 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * [Workshop2: Computations]()
 
 ### Assessments/Due
-* Quiz 2 based on Week 3 readings
+* Quiz 2 based on Week 3 readings with a walkthrough based on week 2 material
 * Workshop 1, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
 * Workshop 2, in-class by end lab
 
@@ -56,7 +56,7 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * [Workshop 3: Logic ]()
 
 ### Assessments/Due
-* Quiz 3 based on Week 4 readings
+* Quiz 3 based on Week 4 readings with a walkthrough based on week 3 material
 * Workshop 2, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
 * Workshop 3, in-class by end lab
 
@@ -71,7 +71,7 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * [Workshop 4: Arrays]()
 
 ### Assessments/Due
-* Quiz 4 based on Week 5 readings
+* Quiz 4 based on Week 5 readings with a walkthrough based on week 4 material
 * Workshop 3, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
 * Workshop 4, in-class by end lab
 
@@ -85,7 +85,7 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * [Workshop 5: Structures]()
 
 ### Assessments/Due
-* Quiz 5 based on Week 6 readings
+* Quiz 5 based on Week 6 readings with a walkthrough based on week 5 material
 * Workshop 4, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
 * Workshop 5, in-class by end lab
 
