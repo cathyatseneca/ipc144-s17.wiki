@@ -109,63 +109,58 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 ## Break Week
 
 ***
-## Week 3
+## Week 8
 
 ### Reading
-* []()
-* []()
-* []()
+* [Functions, Arrays and Structs](https://scs.senecac.on.ca/~ipc144/pages/content/scope.html)
+
 
 ### Tasks/Workshops
-* [Workshop ]()
+* [Workshop 7: Functions with Pointers ]()
 
 ### Assessments/Due
-* Quiz 2 based on Week 3 readings
-* Workshop 1, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
-* Workshop 2, in-class by end lab
+* Quiz 6 based on Week 8 readings, walkthrough based on week 7 material
+* Workshop 7, in-class by end lab
 
 ***
-## Week 3
+## Week 9
 
 ### Reading
-* []()
-* []()
-* []()
+* [Input Functions](https://scs.senecac.on.ca/~ipc144/pages/content/formi.html)
+* [Output Functions](https://scs.senecac.on.ca/~ipc144/pages/content/formo.html)
+* [Library Functions](https://scs.senecac.on.ca/~ipc144/pages/content/libra.html)
 
 ### Tasks/Workshops
-* [Workshop ]()
+* [Workshop 8: Functions, Arrays and Structs ]()
 
 ### Assessments/Due
-* Quiz 2 based on Week 3 readings
-* Workshop 1, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
-* Workshop 2, in-class by end lab
+* Quiz 7 based on Week 9 readings
+* Workshop 7, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
+* Workshop 8, in-class by end lab
 
 ***
-## Week 3
+## Week 10
 
 ### Reading
-* []()
-* []()
-* []()
+* [Text Files](https://scs.senecac.on.ca/~ipc144/pages/content/files.html)
+* [Records and Fields](https://scs.senecac.on.ca/~ipc144/pages/content/table.html)
 
 ### Tasks/Workshops
-* [Workshop ]()
 
 ### Assessments/Due
-* Quiz 2 based on Week 3 readings
-* Workshop 1, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
-* Workshop 2, in-class by end lab
+* Quiz 8 based on Week 10 readings
+* Workshop 8, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
 
 ***
-## Week 3
+## Week 11
 
 ### Reading
-* []()
-* []()
-* []()
+* [Character Strings](https://scs.senecac.on.ca/~ipc144/pages/content/strin.html)
+* [String Library](https://scs.senecac.on.ca/~ipc144/pages/content/sfunc.html)
+* [More Input and Output](https://scs.senecac.on.ca/~ipc144/pages/content/valid.html)
 
 ### Tasks/Workshops
-* [Workshop ]()
+* [Workshop 10: ]()
 
 ### Assessments/Due
 * Quiz 2 based on Week 3 readings
