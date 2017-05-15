@@ -134,7 +134,7 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * [Workshop 8: Functions, Arrays and Structs ]()
 
 ### Assessments/Due
-* Quiz 7 based on Week 9 readings
+* Quiz 7 based on Week 9 readings, , walkthrough based on week 8 material
 * Workshop 7, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
 * Workshop 8, in-class by end lab
 
@@ -148,7 +148,7 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 ### Tasks/Workshops
 
 ### Assessments/Due
-* Quiz 8 based on Week 10 readings
+* Quiz 8 based on Week 10 readings, walkthrough based on week 9 material
 * Workshop 8, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
 
 ***
@@ -163,7 +163,7 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * [Workshop 9: Files]()
 
 ### Assessments/Due
-* Quiz 9 based on Week 11 readings
+* Quiz 9 based on Week 11 readings, walkthrough based on week 10 material
 * Workshop 9, in-class by end lab
 
 ***
@@ -178,7 +178,7 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * [Workshop 10: Strings ]()
 
 ### Assessments/Due
-* Quiz 10 based on Week 12 readings
+* Quiz 10 based on Week 12 readings, walkthrough based on week 11 material
 * Workshop 9, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
 * Workshop 10, in-class by end lab
 
@@ -191,6 +191,6 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 ### Tasks/Workshops
 
 ### Assessments/Due
-* Quiz 11 based on Week 13 readings
+* Quiz 11 based on Week 13 readings, walkthrough based on week 12 material
 * Workshop 10, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
  
