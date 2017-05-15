@@ -1,3 +1,5 @@
+## Sections GG and HH
+
 ## Instructor Info
 
 ### Weeks 1 to 7
