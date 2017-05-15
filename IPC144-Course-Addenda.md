@@ -19,7 +19,7 @@
 ## Evaluation
 
 * Workshops - 30%
-* Final Project - 10%
+* Final Project - 20%
 * Quizzes - 15%
 * Tests - 20%
 * Final Exam - 15%
