@@ -170,9 +170,9 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 ## Week 12
 
 ### Reading
-* [](https://scs.senecac.on.ca/~ipc144/pages/content/searc.html)
-* [](https://scs.senecac.on.ca/~ipc144/pages/content/sarra.html)
-* [](https://scs.senecac.on.ca/~ipc144/pages/content/sorts.html)
+* [Pointers Arrays Structures](https://scs.senecac.on.ca/~ipc144/pages/content/searc.html)
+* [Two Dimensional Arrays](https://scs.senecac.on.ca/~ipc144/pages/content/sarra.html)
+* [Algorithms](https://scs.senecac.on.ca/~ipc144/pages/content/sorts.html)
 
 ### Tasks/Workshops
 * [Workshop 10: Strings ]()
