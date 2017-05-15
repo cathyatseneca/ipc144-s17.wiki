@@ -160,42 +160,37 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * [More Input and Output](https://scs.senecac.on.ca/~ipc144/pages/content/valid.html)
 
 ### Tasks/Workshops
-* [Workshop 10: ]()
+* [Workshop 9: Files]()
 
 ### Assessments/Due
-* Quiz 2 based on Week 3 readings
-* Workshop 1, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
-* Workshop 2, in-class by end lab
+* Quiz 9 based on Week 11 readings
+* Workshop 9, in-class by end lab
 
 ***
-## Week 3
+## Week 12
 
 ### Reading
-* []()
-* []()
-* []()
+* [](https://scs.senecac.on.ca/~ipc144/pages/content/searc.html)
+* [](https://scs.senecac.on.ca/~ipc144/pages/content/sarra.html)
+* [](https://scs.senecac.on.ca/~ipc144/pages/content/sorts.html)
 
 ### Tasks/Workshops
-* [Workshop ]()
+* [Workshop 10: Strings ]()
 
 ### Assessments/Due
-* Quiz 2 based on Week 3 readings
-* Workshop 1, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
-* Workshop 2, in-class by end lab
+* Quiz 10 based on Week 12 readings
+* Workshop 9, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
+* Workshop 10, in-class by end lab
 
 ***
-## Week 3
+## Week 13
 
 ### Reading
-* []()
-* []()
-* []()
+* [Portability](https://scs.senecac.on.ca/~ipc144/pages/content/stand.html)
 
 ### Tasks/Workshops
-* [Workshop ]()
 
 ### Assessments/Due
-* Quiz 2 based on Week 3 readings
-* Workshop 1, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
-* Workshop 2, in-class by end lab
+* Quiz 11 based on Week 13 readings
+* Workshop 10, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
  
