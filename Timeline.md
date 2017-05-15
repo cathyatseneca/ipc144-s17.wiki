@@ -23,7 +23,9 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * [Expressions](https://scs.senecac.on.ca/~ipc144/pages/content/expre.html)
 
 ### Tasks/Workshops
-* [Workshop 1: Getting Started]()
+* [Workshop 1: Getting Started - pdf](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS01/Workshop1.pdf)
+* [Workshop 1: Getting Started - docX](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS01/Workshop1.docx)
+
 
 ### Assessments/Due
 * Quiz 1 based on Week 2 readings
