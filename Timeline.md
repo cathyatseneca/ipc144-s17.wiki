@@ -39,7 +39,8 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * [Style Guidelines](https://scs.senecac.on.ca/~ipc144/pages/content/style.html)
 
 ### Tasks/Workshops
-* [Workshop2: Computations]()
+* [Workshop2: Computations-pdf](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS02/Workshop2.pdf)
+* [Workshop2: Computations-docX](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS02/Workshop2.docx)
 
 ### Assessments/Due
 * Quiz 2 based on Week 3 readings with a walkthrough based on week 2 material
