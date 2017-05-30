@@ -56,7 +56,9 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * [Arrays](https://scs.senecac.on.ca/~ipc144/pages/content/array.html)
 
 ### Tasks/Workshops
-* [Workshop 3: Logic ]()
+* [Workshop 3: Logic - pdf ](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS03/Workshop3.pdf)
+* [Workshop 3: Logic - docX ](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS03/Workshop3.docx)
+
 
 ### Assessments/Due
 * Quiz 3 based on Week 4 readings with a walkthrough based on week 3 material
