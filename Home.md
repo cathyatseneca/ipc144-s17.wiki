@@ -14,4 +14,4 @@
 
 ## extra notes and practice
 * [operators](operators)
-* [My old notes - incomplete](﻿﻿https://www.gitbook.com/book/cathyatseneca/introduction-to-programming-using-c/details)
+* [My old notes - incomplete](https://www.gitbook.com/book/cathyatseneca/introduction-to-programming-using-c/details)
