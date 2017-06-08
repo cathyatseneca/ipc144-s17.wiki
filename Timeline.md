@@ -73,7 +73,8 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * [Structure Types](https://scs.senecac.on.ca/~ipc144/pages/content/struc.html)
 
 ### Tasks/Workshops
-* [Workshop 4: Arrays]()
+* [Workshop 4: Arrays - pdf](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS04/Workshop4.pdf)
+* [Workshop 4: Arrays - docX](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS04/Workshop4.docx)
 
 ### Assessments/Due
 * Quiz 4 based on Week 5 readings with a walkthrough based on week 4 material
