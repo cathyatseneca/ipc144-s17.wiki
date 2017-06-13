@@ -103,8 +103,8 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * None for this week
 
 ### Tasks/Workshops
-* [Workshop 6: Functions - pdf ](* [Workshop 5: Structures - pdf](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS06/Workshop6.pdf)
-* [Workshop 6: Functions - docX ](* [Workshop 5: Structures - pdf](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS06/Workshop6.docX)
+* [Workshop 6: Functions - pdf ](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS06/Workshop6.pdf)
+* [Workshop 6: Functions - docX ](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS06/Workshop6.docX)
 
 ### Assessments/Due
 * Test 1 (during lecture period)
