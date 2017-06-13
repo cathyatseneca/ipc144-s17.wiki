@@ -88,7 +88,8 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * [Pointers](https://scs.senecac.on.ca/~ipc144/pages/content/point.html)
 
 ### Tasks/Workshops
-* [Workshop 5: Structures]()
+* [Workshop 5: Structures - pdf](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS05/Workshop5.pdf)
+* [Workshop 5: Structures - docX](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS05/Workshop5.docX)
 
 ### Assessments/Due
 * Quiz 5 based on Week 6 readings with a walkthrough based on week 5 material
@@ -102,7 +103,8 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * None for this week
 
 ### Tasks/Workshops
-* [Workshop 6: Functions ]()
+* [Workshop 6: Functions - pdf ](* [Workshop 5: Structures - pdf](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS06/Workshop6.pdf)
+* [Workshop 6: Functions - docX ](* [Workshop 5: Structures - pdf](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS06/Workshop6.docX)
 
 ### Assessments/Due
 * Test 1 (during lecture period)
