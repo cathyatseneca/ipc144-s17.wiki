@@ -4,3 +4,4 @@
 * [recipe 1 - expressions](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=recipe1)
 * [recipe 2 - expressions](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=recipe2)
 * [bus tickets - selection](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=bustickets)
+* [fizz buzz - iteration, selection](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=fizzbuzz)
