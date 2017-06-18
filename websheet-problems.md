@@ -4,6 +4,7 @@
 * [recipe 1 - expressions](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=recipe1)
 * [recipe 2 - expressions](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=recipe2)
 * [bus tickets - selection](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=bustickets)
+* [weekend or weekday - selection, iteration, error checking](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=weekday)
 * [fizz buzz - iteration, selection, mathematical expressions](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=fizzbuzz)
 * [print a line of stars - iteration, error checking](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=printstarline)
 * [print a rectangle - iteration, nested iteration, error checking](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=printSolidRectangle)
