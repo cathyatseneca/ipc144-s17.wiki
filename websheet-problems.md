@@ -7,3 +7,4 @@
 * [fizz buzz - iteration, selection, mathematical expressions](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=fizzbuzz)
 * [print a line of stars - iteration, error checking](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=printstarline)
 * [print a rectangle - iteration, nested iteration, error checking](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=printSolidRectangle)
+* [pick a rectangle to print - struct, nested iteration, error checking](https://cscircles.cemc.uwaterloo.ca/websheets/?folder=cpp/cathyatseneca&start=structrects)
