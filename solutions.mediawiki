@@ -1,0 +1,105 @@
+==Q1==
+<pre>
+#include <stdio.h>
+int main(void){
+  int feet;
+  double inches;
+  printf("This program will calculate metric lengths given measurements in\n");
+  printf("imperial units of feet and inches\n\n");
+  printf("Enter the feet portion of the measurement\n");
+  scanf("%d",&feet);
+  printf("Enter the inch portion of the measurement\n");
+  scanf("%lf",&inches);
+  
+  if(feet < 0 || inches < 0){
+    printf("One or more of the values entered was negative\n");
+  }
+  else{
+    printf("%d feet %.2lf inches = %.2lf cm\n",feet, inches, (feet*12+inches)*2.54);
+  }
+}
+</pre>
+==Q2==
+<pre>
+#include <stdio.h>
+int main(void){
+  int biggest = 0;       //stores biggest number encountered so far
+                         //initialize to 0 because we know that 0 or negatives is used
+                         //to terminate program, thus a value of 0 will indicate no data
+                         //was entered.  Furthermore, any number entered will always be bigger
+                         //than 0
+
+  int inputValue;        //stores inputValue entered by user
+
+  printf("This program will tell you the biggest number you entered\n");
+  
+  //prime the loop... ask for a value before you do your first check
+  //in the while condition
+  printf("Enter a number (use 0 or negative value to terminate the program): ");
+  scanf("%d",&inputValue);
+
+  //this loop runs as long as inputValue is positive
+  while(inputValue > 0){
+    //if what the user had entered is bigger than the current biggest value
+    //change biggest to that value
+    if(inputValue > biggest){
+       biggest=inputValue;
+    }
+
+    //ask for another value
+    printf("Enter a number (use 0 or negative value to terminate the program): ");
+    scanf("%d",&inputValue);
+  }
+
+  //if biggest is 0, it means no data was entered.  If even one positive value
+  //was entered, it would have gone into the loop and the if statement
+  if(biggest == 0){
+    printf("You did not enter any positive values\n");
+  }
+  else{
+    printf("The biggest number you entered was: %d\n", biggest);
+  }
+}
+</pre>
+==Q3==
+<pre>
+num: 57691
+n: 1
+num: 5769
+final: 1
+n: 9
+num: 576
+final: 19
+n: 6
+num: 57
+final: 196
+n: 7
+num: 5
+final: 1967
+n: 5
+num: 0
+final: 19675
+</pre>
+
+Q4:
+
+a) Both a double and a float holds floating point values.  A double is however uses more memory.  Because of this, doubles have a higher precision than floating point values.
+
+b) Pass by value is the method that C uses for parameter passing.  It means that the a copy of the value of the argument is passed into a function.  Thus, any changes made to the parameter variables do not alter the variables passed in from the calling function.
+
+For example:
+```
+void f1(int b);
+int main(void){
+    int a = 5;
+    printf("A before: %d\n",a);
+    f1(a);
+    printf("A after: %d\n",a);
+}
+void f1(int b){
+  printf("B before: %d\n", b);  
+  b++;
+  printf("B after: %d\n", b);
+}
+```
+In example above b gets a copy of a.  Changing b in f1, does not alter a in main
