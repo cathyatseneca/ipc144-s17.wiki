@@ -16,4 +16,4 @@
 * [operators](operators)
 * [My old notes - incomplete](https://www.gitbook.com/book/cathyatseneca/introduction-to-programming-using-c/details)
 * [Websheets](websheet-problems)
-* [Practice questions](practice questions) - [Solution](solutions)
+* [More Practice](practice) - [Solution](solutions)
