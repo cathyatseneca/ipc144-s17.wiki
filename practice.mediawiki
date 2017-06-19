@@ -1,0 +1,101 @@
+==Question 1 ==
+
+Write a program that will convert a measurement in imperial units of length into metric units of centimeters.
+
+The user will be asked to enter a measurement in feet and inches.  Your program will take those values and convert it into metric units of centimeters.
+
+* 1 foot = 12 inch
+* 1 inch = 2.54 centimeters (cm)
+
+Your program needs to do a basic check to ensure that the values entered by the user are not negative (they are allowed to be 0, just not negative).  If any of the values are negative the program gives an error message and ends.  The feet portion of the measurement is a whole number while the inches portion is floating point
+
+Sample Runs( Your program must work to specification set above, this sample run is used only to clarify the way the program might look or feel)
+
+===Sample run # 1===
+
+<pre>
+This program will calculate metric lengths given measurements in
+imperial units of feet and inches
+
+Enter the feet portion of the measurement: 4
+Enter the inch portion of the measurement: 11.5
+
+4 feet 11.50 inch = 151.13 cm
+</pre> 
+===Sample run # 2===
+<pre>
+This program will calculate metric lengths given measurements in
+imperial units of feet and inches
+
+Enter the feet portion of the measurement: -4
+Enter the inch portion of the measurement: 11.5
+
+One or more of the values entered was negative
+</pre>
+
+==Question 2 ==
+Write a program that will prompt the user for positive whole numbers and print out the largest number they entered.
+
+The program will begin with a brief introductory message saying what it will do.  It will then ask the user to enter numbers and will keep doing this until they enter a value that is 0 or negative.  It will then print out the largest value the user had entered (not including the 0 or negative value).  If the user had entered no values, the program will display an error message saying that no numbers were entered.
+
+
+Sample Runs( Your program must work to specification set above, this sample run is used only to clarify the way the program might look or feel)
+Sample run # 1
+<pre>
+
+This program will tell the biggest number you entered
+
+Enter a number (use 0 or negative value to terminate program): 5
+Enter a number (use 0 or negative value to terminate program): 15
+Enter a number (use 0 or negative value to terminate program): 42
+Enter a number (use 0 or negative value to terminate program): 3
+Enter a number (use 0 or negative value to terminate program): 10
+Enter a number (use 0 or negative value to terminate program): 0
+
+The biggest number you entered was 42
+</pre>
+
+
+Sample run #2
+
+<pre>
+
+This program will tell the biggest number you entered
+
+Enter a number (use 0 or negative value to terminate program): -1
+
+You did not enter any positive values
+
+</pre>
+
+==Question 3 ==
+What is the EXACT output of the programming?
+
+<pre>
+#include <stdio.h>
+
+int main(void){
+    int num= 57691;
+
+    int final=0;
+
+    int n;
+
+    printf("num: %d\n",num);
+
+    while(num!=0){
+        n=num%10;
+        final=(final*10)+n;
+        num=num/10;
+        printf("n: %d\n",n);
+        printf("num: %d\n",num);
+        printf("final: %d\n",final);
+    }
+}
+</pre>
+
+==Question 4==
+What is the difference between a float and a double?
+
+==Question 5==
+Explain what is meant the the terms "pass by value" and "pass by address".  What are the differeneces between them?
