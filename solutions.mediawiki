@@ -103,3 +103,31 @@ void f1(int b){
 }
 ```
 In example above b gets a copy of a.  Changing b in f1, does not alter a in main
+
+==Q4==
+float and doubles are both data types that represent numbers with decimal values (as opposed to whole numbers).  The difference between them is that float is a 32bit variable while double is 64 bits.  This means that doubles have more bits and is therefore able to be more accurate.
+
+==Q5==
+pass by value means a copy of the value used in the the function call is provided to the function... that is if a variable is used in a function call, the value stored in that variable will be duplicated and given to the function to use.  Any changes made within the function to the argument would be to the copy, thus the original remains unchanged.  pass by address means you are giving the address (location in memory) of a variable to a function.  Since a function receives and address, you can use the dereferencing operator (*) to modify the data at that address.  Effectively this allows you to make changes to variables declared outside the function.
+
+==Q6==
+Solution, explanation beside each line in comments, you don't need to provide explanation in your solution...its just there to help you see why it is what it is.
+
+<pre>
+first 456 second 78   //just the numbers
+A - v: 56             //part of extract(first), 456%100 is 56
+B - v: 5              //part of extract(first), 56/10 is 5, remember drop numbers after decimal point
+C - v: 5              //part of extract(first), v is not more than 5 or less than 3, so it stays 5
+A - v: 78             //part of extract(second), 78%100 is 78
+B - v: 7              //part of extract(second), 78/10 is 7
+C - v: 4              //part of extract(second), 7 is more than 5, so v becomes 4
+first: 456, second 78 //first and second are unchanged, remember pass by value so v is copy of first & second
+alpha: 5, beat 4      //5 was returned from extract(first), 4 from extract(second) so alpha=5, beta=4
+====                  //next 5 rows comes from draw(alpha,beta)
+****                  //alpha is 5, beta is 4,  the outer loop runs alpha time
+====                  //determines number of rows to draw
+****                  //inner loops run beta times, depending on what row, 
+====                  //it draws line of = or * alternating always starts with = in first line
+                       //not sure why the wiki seems to be putting in extra lines when it displays but
+                       //there aren't any blank lines in output
+</pre>
