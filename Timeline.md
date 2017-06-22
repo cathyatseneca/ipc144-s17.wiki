@@ -126,6 +126,7 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 
 ### Assessments/Due
 * Quiz 6 based on Week 8 readings, walkthrough based on week 7 material
+* Workshop 6, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
 * Workshop 7, in-class by end lab
 * Project Milestone 1, due July 4
 
