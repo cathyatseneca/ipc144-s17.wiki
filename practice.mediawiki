@@ -105,7 +105,7 @@ What is the Exact output for the following program
 
 <pre>
 #include <stdio.h>
-int fix(int v);
+int extract(int v);
 void draw(int alpha, int beta);
 
 int main(void){
