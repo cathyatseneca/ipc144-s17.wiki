@@ -127,6 +127,7 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 ### Assessments/Due
 * Quiz 6 based on Week 8 readings, walkthrough based on week 7 material
 * Workshop 7, in-class by end lab
+* Project Milestone 1, due July 4
 
 ***
 ## Week 9
@@ -143,6 +144,7 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 * Quiz 7 based on Week 9 readings, , walkthrough based on week 8 material
 * Workshop 7, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
 * Workshop 8, in-class by end lab
+* Project MS 2 - July 13
 
 ***
 ## Week 10
@@ -171,6 +173,7 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 ### Assessments/Due
 * Quiz 9 based on Week 11 readings, walkthrough based on week 10 material
 * Workshop 9, in-class by end lab
+* Project MS 3 - July 25
 
 ***
 ## Week 12
@@ -199,4 +202,5 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 ### Assessments/Due
 * Quiz 11 based on Week 13 readings, walkthrough based on week 12 material
 * Workshop 10, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
+* Project MS 4 - Due Aug. 9
  
