@@ -105,7 +105,7 @@ NOTE: Workshop links are not currently in place as they are being updated.  Will
 ### Tasks/Workshops
 * [Workshop 6: Functions - pdf ](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS06/Workshop6.pdf)
 * [Workshop 6: Functions - docX ](https://github.com/Seneca-144100/IPC-Workshops/blob/master/WS06/Workshop6.docX)
-
+* [Project: Milestone 1](https://github.com/Seneca-144100/IPC-Project)
 ### Assessments/Due
 * Test 1 (during lecture period)
 * Workshop 5, at-home and reflection portion (Section GG - Tuesday, section HH - Wednesday)
