@@ -16,7 +16,16 @@ The following are comment codes for T1 (programming questions (Q6 and Q8).  You 
 * D - logical error - Need a loop structure (while or do-while) to error check as more than one input can be wrong. -1
 * E - Expression error - expression used to check for error is wrong.  Invalid values are ```values < 0  || values > number of free coffees```  -1/2 to -2 depending on how far off it is
 * F - Need to do another scanf() after showing error message -1
-
+* G - Error checking needs to be structured in one single expression not spread into separate if/else statements.  General structure: -1
+```
+print a prompt
+read a number
+while (number is not valid){
+  print error, and prompt
+  read a number
+}
+```
+* H - must either prompt for coffee before error checking for first time or after
 
 
 
