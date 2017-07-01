@@ -11,6 +11,11 @@ The following are comment codes for T1 (programming questions (Q6 and Q8).  You 
 
 * A - number of leftover points depends on how many free coffees the user wants.  Can't just use % operator.  Correct formula is ```leftover points = total points - (number of free coffees * 8)``` -1
 * B - error calculating number of free coffees.  Correct formula: ```number of free coffees = number of points /8 ``` -1
+* C - logical error - sequencing is wrong (order with which you do various tasks) -1 each
+* D - logical error - Need a loop structure (while or do-while) to error check as more than one input can be wrong. -1
+* E - Expression error - expression used to check for error is wrong.  Invalid values are ```values < 0  || values > number of free coffees```  -1/2 to -2 depending on how far off it is
+
+
 
 
 
