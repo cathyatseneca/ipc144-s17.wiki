@@ -15,6 +15,7 @@ The following are comment codes for T1 (programming questions (Q6 and Q8).  You 
 * C - logical error - sequencing is wrong (order with which you do various tasks) -1 each
 * D - logical error - Need a loop structure (while or do-while) to error check as more than one input can be wrong. -1
 * E - Expression error - expression used to check for error is wrong.  Invalid values are ```values < 0  || values > number of free coffees```  -1/2 to -2 depending on how far off it is
+* F - Need to do another scanf() after showing error message -1
 
 
 
