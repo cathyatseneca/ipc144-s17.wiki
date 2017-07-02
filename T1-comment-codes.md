@@ -8,6 +8,7 @@ The following are comment codes for T1 (programming questions (Q6 and Q8).  You 
 * D - logical error - sequencing.  You cannot divide before the sum is completed -1
 * E - summing is not correctly done -1
 * F - if you use an int to sum the values, you must cast to double before you divide or divide by a double (ie 1000.0 and not 1000 for example) -1
+* G - initialize variable used for summing to 0 before adding to it -1
 
 ### Q8
 
