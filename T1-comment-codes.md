@@ -37,3 +37,5 @@ while (some expression);{
    //anything here is not in loop because of the ; at the following the ) in line above
 }
 ```
+* M - Creating an infinite loop and then using break to get out inside a selection is NOT good practice.   While this works, its a terrible way to write your loop. -2 
+
