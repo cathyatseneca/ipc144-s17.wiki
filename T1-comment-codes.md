@@ -31,5 +31,9 @@ while (number is not valid){
 * I - variables must generally be declared locally within a function.  Global variables are to be avoided. -2
 * J - the word **free** is a keyword in C and thus cannot be used for a variable name - No marks deducted
 * K - Cannot hardcode program with sample data... must write to spec and calculate values -1
-
-
+* L - putting a ; at the end of a control structure ends the control structure:  -1
+```
+while (some expression);{
+   //anything here is not in loop because of the ; at the following the ) in line above
+}
+```
