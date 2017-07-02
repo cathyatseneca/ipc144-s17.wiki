@@ -27,6 +27,7 @@ while (number is not valid){
 }
 ```
 * H - must either prompt for coffee before error checking for first time or after
+* I - variables must generally be declared locally within a function.  Global variables are to be avoided. -2
 
 
 
