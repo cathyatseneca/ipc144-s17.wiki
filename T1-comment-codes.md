@@ -29,7 +29,7 @@ while (number is not valid){
 ```
 * H - must either prompt for coffee before error checking for first time or after
 * I - variables must generally be declared locally within a function.  Global variables are to be avoided. -2
-
+* J - the word **free** is a keyword in C and thus cannot be used for a variable name - No marks deducted
 
 
 
