@@ -113,3 +113,43 @@ final peach: 5.2
 ```
 
 ### Q8
+
+
+```c
+
+#include <stdio.h>
+int main(void){
+    int points;
+    int entitled;
+    int coffeesWanted;
+    int pointsLeft;
+
+    //prompt and read number of pointers
+    printf("Please enter how many points you have: ");
+    scanf("%d",&points);
+
+    //calculate how many free coffees they can get
+    entitled = points/8;
+
+    //print that info out
+    printf("You are entitled to %d free coffees.\n",entitled);
+
+    //ask how many free coffees and read it in
+    printf("Enter number of free coffees would you like: ");
+    scanf("%d",&coffeesWanted);
+    
+    //check to see if it is valid 
+    //can't want a negative number of coffees or more than entitled
+    while(coffeesWanted < 0 || coffeesWanted > entitled){
+        printf("Invalid number, please re-enter: ");
+        scanf("%d",&coffeesWanted);
+    }
+   
+   //can't use points%8 here... because we don't know they will get as many
+   //as they can.  it would only work if they coffeesWanted == entitled
+   pointsLeft = points - (coffeesWanted*8);
+ 
+   printf("Thank you.  You have %d points left.\n",pointsLeft);
+   return 0;
+}
+```
